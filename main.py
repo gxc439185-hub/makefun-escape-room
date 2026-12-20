@@ -1,3 +1,4 @@
+# v2: polished entry
 import os
 html="""<!doctype html><meta charset=utf-8><title>Escape the Study</title>
 <style>body{font-family:sans-serif;background:#222;color:#eee;text-align:center}button{margin:6px;padding:10px 18px;font-size:16px}</style>
